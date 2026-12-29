@@ -14,10 +14,11 @@ Each release lists the SHA-256 of both files. The Windows installer is not code-
 SmartScreen may warn you. Compare the hash before running it:
 
 ```powershell
-Get-FileHash .\RenderSquare-Setup-0.1.0.exe
+Get-FileHash .\RenderSquare-Setup-0.2.0.exe
 ```
 
-Phone control needs a relay invitation for now. Rendering on the PC works without it.
+Both apps ask for an ID and password that you get from us. Phone control also needs a relay
+invitation for now.
 
 This repository holds downloads only, not the source code. Unreal Engine is a trademark of Epic
 Games. RenderSquare is not affiliated with Epic Games.
